@@ -93,3 +93,5 @@ message/rfc822=userapp-Thunderbird-51E0U3.desktop;
 x-scheme-handler/net.thunderbird=userapp-Thunderbird-R111U3.desktop;
 x-scheme-handler/xmcl=xmcl.desktop;
 x-scheme-handler/antigravity=antigravity.desktop;
+x-scheme-handler/sms=org.gnome.Shell.Extensions.GSConnect.desktop;
+x-scheme-handler/tel=org.gnome.Shell.Extensions.GSConnect.desktop;
