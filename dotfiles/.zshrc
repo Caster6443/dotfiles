@@ -9,6 +9,12 @@ if [[ ! -r /etc/zsh/keephack ]]; then
     source "$HOME/.local/share/grml-zsh/keephack"
 fi
 
+# 补全中的其他用户可写目录沿用终端前景色，避免蓝字绿底难以辨认。
+if zstyle -a ':completion::default' list-colors completion_colors; then
+    zstyle ':completion:*:default' list-colors "${completion_colors[@]/#ow=*/ow=01;39;49}"
+fi
+unset completion_colors
+
 export EDITOR=${EDITOR:-vim}
 export PAGER=${PAGER:-less}
 
