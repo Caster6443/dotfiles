@@ -28,10 +28,9 @@ alias rmpc="rmpc; mpc stop"
 alias rm='trash-put'
 
 # 沿用 Fish 的常用命令和 Git 缩写。
-alias getaudio='yt-dlp -x --audio-format mp3 --no-playlist --embed-thumbnail --cookies-from-browser firefox'
+alias getaudio='yt-dlp -x --audio-format mp3 --no-playlist --embed-thumbnail --cookies-from-browser "firefox:$HOME/.config/zen/fiee3rci.Default (release)"'
 alias ssh='TERM=xterm-256color command ssh'
 alias ds='dsh web --no-open'
-alias lg='lazygit'
 alias gd='git diff'
 alias ga='git add .'
 alias gc='git commit -am'
